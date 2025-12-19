@@ -1,0 +1,12 @@
+pour lancer brocker dans cmd en tand que admin 
+cd "C:\Program Files\mosquitto"
+.\mosquitto.exe -v
+OpenSSL version...
+mosquitto version ...
+Opening ipv4 listen socket on port 1883
+pour le subscriber : cd "C:\Program Files\mosquitto"
+.\mosquitto_sub.exe -h localhost -t test/sabrine
+
+ Get-NetTCPConnection -LocalPort 1883 | Select-Object LocalAddress, LocalPort, State, OwningProcess
+  C:\Windows\System32\taskkill.exe /PID 4936 /F
+  mosquitto.exe -v
